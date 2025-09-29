@@ -5,6 +5,8 @@ En PyTorch o TensorFlow, un DataLoader es una herramienta que carga los datos de
 Permite dividir el dataset en pequeños lotes (batches) para que el modelo no tenga que procesar todos los datos de una sola vez (lo cual sería muy lento y consumiría mucha memoria). También puede mezclar los datos (shuffle) en cada época para que el entrenamiento no aprenda un orden específico. Puede trabajar en paralelo para acelerar la lectura de datos.
 En resumen, automatiza el proceso de alimentar los datos al modelo durante el entrenamiento y la validación.
 
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/b9c74b0e-9573-46ac-b4ad-acd8ee95437f" />
+
 # ¿Cuál es la relación entre batch_size, DataLoader y la optimización?
 Se basa en cómo se dividen y procesan los datos durante el entrenamiento de un modelo.
 
