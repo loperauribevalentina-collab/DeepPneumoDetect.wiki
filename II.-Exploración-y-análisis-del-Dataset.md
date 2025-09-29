@@ -1,0 +1,23 @@
+# Distribución de los datos
+
+<img width="423" height="145" alt="image" src="https://github.com/user-attachments/assets/2a9fcdf7-3ec9-491b-8518-34201871853f" />
+
+Las clases que el modelo está intentando distinguir se codifican numéricamente, según se indica al final:
+
+Clase 0: NORMAL (Radiografías de tórax sin neumonía).
+Clase 1: PNEUMONIA (Radiografías de tórax con neumonía).
+
+<img width="1622" height="363" alt="image" src="https://github.com/user-attachments/assets/fd7cd62e-a81b-4bb1-bd92-e1b03d22872e" />
+
+# Análisis exploratorio
+## A. Conjunto de Entrenamiento (Train)
+El conjunto de entrenamiento está desbalanceado. Hay 3,875 casos de Neumonía (Clase 1) frente a 1,341 casos Normales (Clase 0).
+Esto implica que el modelo estará expuesto a casi 3 veces más ejemplos de Neumonía que de Normal, lo que puede llevar a un sesgo a favor de predecir la Clase 1. Se deberán aplicar técnicas de manejo de desbalance de clases.
+
+## B. Conjunto de Validación (Val)
+El conjunto de validación es extremadamente pequeño (solo 16 muestras) y está perfectamente balanceado (8 vs. 8).
+Esto implica que este conjunto es insuficiente para una validación robusta y las métricas obtenidas con él pueden ser poco confiables o no generalizables. Un conjunto de validación tan pequeño es una limitación metodológica.
+
+## C. Conjunto de Prueba (Test)
+El conjunto de prueba tiene un tamaño razonable (624 muestras) y, aunque está algo desbalanceado (390 vs. 234), es mucho menos que el conjunto de entrenamiento.
+Las métricas de rendimiento final deben ser interpretadas cuidadosamente, pero el desbalance es manejable. Este conjunto se utilizará para obtener la estimación final e imparcial del rendimiento del modelo.
