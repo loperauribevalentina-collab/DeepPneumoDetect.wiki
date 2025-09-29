@@ -1,5 +1,3 @@
-**Welcome to the DeepPneumoDetect wiki!**
-
 **Proyecto:** _DeepPneumoDetect_
 
 **Introducción**
