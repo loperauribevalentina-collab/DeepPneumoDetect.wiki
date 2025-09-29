@@ -6,13 +6,13 @@ Permite dividir el dataset en pequeños lotes (batches) para que el modelo no te
 En resumen, automatiza el proceso de alimentar los datos al modelo durante el entrenamiento y la validación.
 
 # ¿Cuál es la relación entre batch_size, DataLoader y la optimización?
-se basa en cómo se dividen y procesan los datos durante el entrenamiento de un modelo.
+Se basa en cómo se dividen y procesan los datos durante el entrenamiento de un modelo.
 
-batch_size es la cantidad de muestras que se envían juntas en cada iteración. Un batch pequeño permite más actualizaciones de los pesos por época, favoreciendo una mayor capacidad de generalización y menor uso de memoria, pero introduce más ruido en el cálculo del gradiente, lo que puede hacer el entrenamiento menos estable. En cambio, un batch grande reduce el ruido, produce gradientes más precisos y un entrenamiento más suave y estable, pero requiere más memoria y puede converger a mínimos menos generalizables.
+**Batch_size** es la cantidad de muestras que se envían juntas en cada iteración. Un batch pequeño permite más actualizaciones de los pesos por época, favoreciendo una mayor capacidad de generalización y menor uso de memoria, pero introduce más ruido en el cálculo del gradiente, lo que puede hacer el entrenamiento menos estable. En cambio, un batch grande reduce el ruido, produce gradientes más precisos y un entrenamiento más suave y estable, pero requiere más memoria y puede converger a mínimos menos generalizables.
 
-DataLoader es el encargado de tomar el dataset y dividirlo en lotes según el batch_size, entregándolos de forma eficiente al modelo. Además, puede barajar los datos (shuffle), cargarlos en paralelo (num_workers) y optimizar la velocidad de lectura.
+**DataLoader** es el encargado de tomar el dataset y dividirlo en lotes según el batch_size, entregándolos de forma eficiente al modelo. Además, puede barajar los datos (shuffle), cargarlos en paralelo (num_workers) y optimizar la velocidad de lectura.
 
-En la optimización, el tamaño del lote influye directamente en el número de pasos de actualización por época:
+En la **optimización**, el tamaño del lote influye directamente en el número de pasos de actualización por época:
 
 Lotes pequeños → más pasos de optimización, aprendizaje más dinámico, pero más lento por época.
 
