@@ -3,7 +3,7 @@
 **Proyecto:** _DeepPneumoDetect_
 
 **Introducción**
-Bienvenido/a al repositorio de [Nombre de tu Proyecto], un proyecto desarrollado como parte del Laboratorio II de Automatización 2.
+Bienvenido/a al repositorio de _DeepPneumoDetect_, un proyecto desarrollado como parte del Laboratorio II de Automatización 2.
 
 Nuestro objetivo principal es aplicar los principios de Deep Learning para desarrollar un modelo de clasificación de imágenes médicas que sea capaz de detectar la presencia de neumonía a partir de radiografías de tórax. Este proyecto se enfoca en la implementación práctica de todo el proceso de construcción y entrenamiento de un modelo de este tipo.
 
