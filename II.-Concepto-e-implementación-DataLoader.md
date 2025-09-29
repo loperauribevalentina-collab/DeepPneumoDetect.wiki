@@ -19,6 +19,3 @@ Lotes pequeños → más pasos de optimización, aprendizaje más dinámico, per
 Lotes grandes → menos pasos de optimización, entrenamiento más rápido por época, pero con menor frecuencia de ajustes.
 
 En resumen, el DataLoader usa el batch_size para decidir cuántas muestras entregar en cada iteración, lo que impacta la estabilidad, velocidad y capacidad de generalización del modelo durante el proceso de optimización.
-
-### num
-fihrg
