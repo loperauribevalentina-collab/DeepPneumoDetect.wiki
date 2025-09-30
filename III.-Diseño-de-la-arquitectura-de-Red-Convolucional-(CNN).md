@@ -33,4 +33,5 @@ Equilibrio entre precisión y eficiencia: Comparada con VGG, ResNet necesita men
 Flexibilidad: Puedes usar versiones más pequeñas (ResNet-34) si los recursos son limitados, o más grandes (ResNet-50 o ResNet-101) si quieres máxima precisión.
 
 En pocas palabras: ResNet captura patrones complejos de manera eficiente y estable, lo que es ideal para detectar anomalías sutiles en radiografías de tórax.
+
 <img width="375" height="612" alt="image" src="https://github.com/user-attachments/assets/a392f990-76ad-4e59-a6bf-81f5e51d699d" />
