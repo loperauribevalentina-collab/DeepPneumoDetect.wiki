@@ -21,3 +21,15 @@ Esto implica que este conjunto es insuficiente para una validación robusta y la
 ## C. Conjunto de Prueba (Test)
 El conjunto de prueba tiene un tamaño razonable (624 muestras) y, aunque está algo desbalanceado (390 vs. 234), es mucho menos que el conjunto de entrenamiento.
 Las métricas de rendimiento final deben ser interpretadas cuidadosamente, pero el desbalance es manejable. Este conjunto se utilizará para obtener la estimación final e imparcial del rendimiento del modelo.
+
+# ¿Cuál fue el preprocesamiento desarrolado?
+
+En el entrenamiento, se implementó data augmentation exclusivamente sobre la clase NORMAL (rotaciones, volteos, cambios de brillo, etc.).De esta forma, aunque la cantidad de imágenes no aumentó físicamente, el modelo ve variaciones diferentes de las imágenes minoritarias en cada epoch, reduciendo el sesgo hacia la clase mayoritaria.
+
+En los conjuntos de validación (Val) y prueba (Test) no se aplicó data augmentation porque su función es medir el rendimiento real del modelo sobre datos que no ha visto antes. Si se usara augmentation en estos conjuntos, las imágenes se alterarían y los resultados no reflejarían el desempeño del modelo en condiciones reales. Por eso, tanto Val como Test solo fueron normalizados (ajustados en tamaño y escala de píxeles), sin modificaciones adicionales.
+
+Como conclusión:
+
+Train = sí augmentation (para aprender mejor y balancear).
+
+Val y Test = solo normalización (para evaluar de forma justa y realista).
