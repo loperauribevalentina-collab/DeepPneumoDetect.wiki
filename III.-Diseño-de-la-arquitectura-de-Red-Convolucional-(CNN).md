@@ -21,3 +21,15 @@ La arquitectura Inception combina convoluciones de diferentes tamaños dentro de
 
 ## U-Net
 U-Net está diseñada para segmentación de imágenes y es ampliamente usada en medicina. Combina un camino de contracción (encoder) que captura contexto y un camino de expansión (decoder) que permite localizar estructuras con precisión. Es ideal para segmentar órganos, tumores o lesiones en radiografías, resonancias y tomografías.
+
+## Arquitectura seleccionada
+### ResNet ¿Por qué?
+Permite redes profundas sin perder precisión: Las radiografías tienen detalles muy sutiles (pequeñas manchas, zonas opacas). Redes profundas como ResNet pueden capturar esas características, y sus conexiones residuales evitan que la información importante se “pierda” en capas muy profundas.
+
+Alta efectividad comprobada en imágenes médicas: ResNet ha sido ampliamente usada en proyectos de diagnóstico médico, incluyendo radiografías de tórax, mostrando resultados confiables en clasificación de enfermedades como neumonía.
+
+Equilibrio entre precisión y eficiencia: Comparada con VGG, ResNet necesita menos parámetros para lograr alta precisión, lo que significa menos consumo de memoria y menos tiempo de entrenamiento sin sacrificar exactitud.
+
+Flexibilidad: Puedes usar versiones más pequeñas (ResNet-34) si los recursos son limitados, o más grandes (ResNet-50 o ResNet-101) si quieres máxima precisión.
+
+En pocas palabras: ResNet captura patrones complejos de manera eficiente y estable, lo que es ideal para detectar anomalías sutiles en radiografías de tórax.
