@@ -1,6 +1,6 @@
 # Distribución de los datos
 
-<img width="423" height="145" alt="image" src="https://github.com/user-attachments/assets/2a9fcdf7-3ec9-491b-8518-34201871853f" />
+<img width="436" height="150" alt="image" src="https://github.com/user-attachments/assets/d08795a1-9a7e-40dd-9eab-3a92becd4ca1" />
 
 Las clases que el modelo está intentando distinguir se codifican numéricamente, según se indica al final:
 
