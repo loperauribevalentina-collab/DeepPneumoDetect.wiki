@@ -8,3 +8,12 @@ VGG es una arquitectura más profunda que LeNet, caracterizada por usar bloques 
 
 ## ResNet
 ResNet introduce la idea de “residual connections” o conexiones de salto, que permiten que la información se transfiera directamente a capas posteriores, evitando el problema de degradación en redes muy profundas. Esto permite construir redes muy profundas sin perder precisión. En el ámbito médico, ResNet es muy útil para clasificaciones complejas y diagnósticos automatizados en imágenes de alta resolución, como resonancias magnéticas o tomografías, donde se requiere un aprendizaje profundo de características finas y jerárquicas.
+
+## DenseNet
+DenseNet conecta cada capa con todas las capas anteriores mediante conexiones densas, lo que mejora la propagación de características y el flujo de gradientes. En imágenes médicas, esto permite identificar detalles muy finos, como microlesiones o pequeños tumores, optimizando la precisión sin aumentar demasiado la complejidad de la red.
+
+## Inception (GoogLeNet)
+La arquitectura Inception combina convoluciones de diferentes tamaños dentro del mismo bloque, capturando simultáneamente características a distintas escalas. Esto es muy útil en imágenes médicas donde estructuras de distintos tamaños, como órganos y lesiones, deben ser detectadas en la misma imagen.
+
+## U-Net
+U-Net está diseñada para segmentación de imágenes y es ampliamente usada en medicina. Combina un camino de contracción (encoder) que captura contexto y un camino de expansión (decoder) que permite localizar estructuras con precisión. Es ideal para segmentar órganos, tumores o lesiones en radiografías, resonancias y tomografías.
