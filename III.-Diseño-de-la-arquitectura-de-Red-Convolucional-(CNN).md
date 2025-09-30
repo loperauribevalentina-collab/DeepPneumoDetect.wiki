@@ -1,5 +1,8 @@
 Las redes neuronales convolucionales (CNN) son un tipo de red profunda especialmente diseñadas para procesar imágenes. Su capacidad para detectar patrones espaciales y características jerárquicas las hace ideales para aplicaciones en imágenes médicas, donde identificar anomalías, tejidos específicos o lesiones es fundamental. A continuación, se presentan algunas de las arquitecturas más utilizadas en este campo, explicadas de manera sencilla:
 
+<img width="708" height="353" alt="image" src="https://github.com/user-attachments/assets/acb9f336-8ed5-43f9-884d-006773b2a694" />
+
+
 ## LeNet
 LeNet es una de las primeras redes convolucionales desarrolladas, diseñada originalmente para reconocer dígitos manuscritos. Su arquitectura es simple, con unas pocas capas convolucionales seguidas de capas de pooling y capas completamente conectadas al final. En imágenes médicas, LeNet puede utilizarse para tareas básicas de clasificación, como detectar anomalías simples en radiografías o segmentar estructuras pequeñas, gracias a su bajo requerimiento de recursos y su facilidad de entrenamiento.
 
