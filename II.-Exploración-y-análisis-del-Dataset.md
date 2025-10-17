@@ -22,14 +22,14 @@ Esto implica que este conjunto es insuficiente para una validación robusta y la
 El conjunto de prueba tiene un tamaño razonable (624 muestras) y, aunque está algo desbalanceado (390 vs. 234), es mucho menos que el conjunto de entrenamiento.
 Las métricas de rendimiento final deben ser interpretadas cuidadosamente, pero el desbalance es manejable. Este conjunto se utilizará para obtener la estimación final e imparcial del rendimiento del modelo.
 
-# ¿Cuál fue el preprocesamiento desarrolado?
+# ¿Cuál fue el preprocesamiento desarrollado?
 
-En el entrenamiento, se implementó data augmentation exclusivamente sobre la clase NORMAL (rotaciones, volteos, cambios de brillo, etc.).De esta forma, aunque la cantidad de imágenes no aumentó físicamente, el modelo ve variaciones diferentes de las imágenes minoritarias en cada epoch, reduciendo el sesgo hacia la clase mayoritaria.
+En el entrenamiento, se implementó aumento de datos exclusivamente sobre la clase NORMAL (rotaciones, volteos horizontales, cambios leves de brillo, entre otros). Este procedimiento tuvo como objetivo reducir el desbalance de clases existente frente a las imágenes de neumonía, que suelen ser mucho más numerosas.
+Aunque la cantidad total de imágenes no se incrementó significativamente, el modelo fue expuesto a variaciones sintéticas y más diversas de la clase minoritaria en cada época, lo cual contribuyó a disminuir el sesgo de aprendizaje hacia la clase mayoritaria y a mejorar la capacidad de generalización.
 
-En los conjuntos de validación (Val) y prueba (Test) no se aplicó data augmentation porque su función es medir el rendimiento real del modelo sobre datos que no ha visto antes. Si se usara augmentation en estos conjuntos, las imágenes se alterarían y los resultados no reflejarían el desempeño del modelo en condiciones reales. Por eso, tanto Val como Test solo fueron normalizados (ajustados en tamaño y escala de píxeles), sin modificaciones adicionales.
+En los conjuntos de validación (Val) y prueba (Test) no se aplicó ningún tipo de aumento de datos, ya que su propósito es medir el desempeño real del modelo sobre imágenes que no ha visto durante el entrenamiento. Si se alteraran estas imágenes, los resultados dejarían de reflejar la capacidad real del modelo en escenarios clínicos o de diagnóstico.
+Por ello, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización, los cuales incluyeron:
 
-Como conclusión:
+Redimensionamiento de las imágenes a un tamaño fijo (por ejemplo, 224×224 píxeles), compatible con la arquitectura base seleccionada (MobileNetV2).
 
-Train = sí augmentation (para aprender mejor y balancear).
-
-Val y Test = solo normalización (para evaluar de forma justa y realista).
+Escalado de los valores de píxel a un rango normalizado (generalmente entre 0 y 1 o con media y desviación estándar centradas), garantizando que todas las imágenes sean procesadas bajo las mismas condiciones de iluminación y contraste.
