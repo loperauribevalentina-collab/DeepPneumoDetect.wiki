@@ -36,6 +36,14 @@ Esto resulta especialmente útil porque las imágenes médicas suelen tener data
 
 Por estas razones, MobileNetV2 encaja perfectamente en este proyecto, ya que permite clasificar radiografías como normales o con neumonía de manera eficiente, estable y con un rendimiento adecuado para una aplicación de apoyo diagnóstico en el área biomédica.
 
+***
+
 
 
 <img width="723" height="319" alt="image" src="https://github.com/user-attachments/assets/0806aeaa-3df3-41bc-b7d3-138d8299b0b8" />
+***
+
+***
+
+***
+> > 
