@@ -28,7 +28,7 @@ U-Net está diseñada para segmentación de imágenes y es ampliamente usada en 
 
 ## Arquitectura seleccionada
 ### MobileNetV2 ¿Por qué?
-En este proyecto implementé la arquitectura MobileNetV2, una red neuronal convolucional diseñada para lograr un excelente equilibrio entre precisión, eficiencia y bajo consumo de recursos.
+En este proyecto se implementó la arquitectura MobileNetV2, una red neuronal convolucional diseñada para lograr un excelente equilibrio entre precisión, eficiencia y bajo consumo de recursos.
 Su estructura basada en convoluciones separables en profundidad y bloques residuales invertidos permite extraer características visuales complejas con un número reducido de parámetros, lo que la hace ideal para tareas de análisis de imágenes médicas.
 
 Además, al aplicar transfer learning utilizando la versión preentrenada en ImageNet, el modelo parte con un conocimiento previo sobre formas y texturas generales, lo que facilita su adaptación a las radiografías de tórax.
