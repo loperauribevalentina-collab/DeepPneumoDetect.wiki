@@ -27,16 +27,11 @@ La arquitectura Inception combina convoluciones de diferentes tamaños dentro de
 U-Net está diseñada para segmentación de imágenes y es ampliamente usada en medicina. Combina un camino de contracción (encoder) que captura contexto y un camino de expansión (decoder) que permite localizar estructuras con precisión. Es ideal para segmentar órganos, tumores o lesiones en radiografías, resonancias y tomografías.
 
 ## Arquitectura seleccionada
-### ResNet ¿Por qué?
-Permite redes profundas sin perder precisión: Las radiografías tienen detalles muy sutiles (pequeñas manchas, zonas opacas). Redes profundas como ResNet pueden capturar esas características, y sus conexiones residuales evitan que la información importante se “pierda” en capas muy profundas.
-
-Alta efectividad comprobada en imágenes médicas: ResNet ha sido ampliamente usada en proyectos de diagnóstico médico, incluyendo radiografías de tórax, mostrando resultados confiables en clasificación de enfermedades como neumonía.
-
-Equilibrio entre precisión y eficiencia: Comparada con VGG, ResNet necesita menos parámetros para lograr alta precisión, lo que significa menos consumo de memoria y menos tiempo de entrenamiento sin sacrificar exactitud.
-
-Flexibilidad: Puedes usar versiones más pequeñas (ResNet-34) si los recursos son limitados, o más grandes (ResNet-50 o ResNet-101) si quieres máxima precisión.
-
-En pocas palabras: ResNet captura patrones complejos de manera eficiente y estable, lo que es ideal para detectar anomalías sutiles en radiografías de tórax.
+### MobileNetV2 ¿Por qué?
+Para este proyecto implementé la arquitectura MobileNetV2, una red neuronal convolucional moderna y eficiente.
+La escogí porque ofrece un equilibrio ideal entre precisión y rapidez, lo que la hace perfecta para trabajar con conjuntos de imágenes médicas sin requerir gran capacidad de cómputo.
+Además, aprovecha el enfoque de transfer learning, que me permitió usar una base de conocimiento ya entrenada y adaptarla a mi problema específico de detección de neumonía.
+Gracias a esto, el modelo pudo aprender características relevantes de las radiografías de tórax en menos tiempo y con buenos resultados, mostrando un rendimiento estable y una clara diferenciación entre casos normales y patológicos.
 
 
 
