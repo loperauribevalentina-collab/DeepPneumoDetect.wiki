@@ -29,3 +29,9 @@ Aunque la cantidad total de imágenes no se incrementó significativamente, el m
 
 En los conjuntos de validación (Val) y prueba (Test) no se aplicó ningún tipo de aumento de datos, ya que su propósito es medir el desempeño real del modelo sobre imágenes que no ha visto durante el entrenamiento. Si se alteraran estas imágenes, los resultados dejarían de reflejar la capacidad real del modelo en escenarios clínicos o de diagnóstico.
 Por ello, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización
+
+## Balanceo y muestreo de clases
+
+Dado que la base de datos Chest X-Ray (Pneumonia) presenta un número significativamente mayor de imágenes de neumonía respecto a las normales, se emplearon estrategias para mitigar este desbalance.
+En particular, se calculó un peso por clase mediante class_weight y se utilizó un muestreador ponderado (WeightedRandomSampler) que permite equilibrar la representación de ambas clases en cada lote de entrenamiento.
+De esta manera, cada mini-lote de imágenes mantiene una proporción más justa entre clases, lo que evita que la red se incline hacia la detección preferente de neumonía.
