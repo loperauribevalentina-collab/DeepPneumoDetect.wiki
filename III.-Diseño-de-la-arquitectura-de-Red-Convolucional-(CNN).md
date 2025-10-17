@@ -9,6 +9,10 @@ LeNet es una de las primeras redes convolucionales desarrolladas, diseñada orig
 ## VGG
 VGG es una arquitectura más profunda que LeNet, caracterizada por usar bloques de capas convolucionales de 3×3 y capas de pooling para reducir la dimensión de la imagen progresivamente. Su fuerza radica en la simplicidad y uniformidad de sus bloques, lo que facilita la extracción de características complejas. En imágenes médicas, VGG se utiliza para clasificaciones más detalladas, como diferenciar tipos de tumores o detectar lesiones finas, donde se necesita captar patrones sutiles en las imágenes.
 
+##MobileNetV2
+
+MobileNetV2 es una arquitectura optimizada para dispositivos con recursos limitados, como teléfonos móviles o equipos médicos portátiles. Utiliza convoluciones separables en profundidad (depthwise separable convolutions) y bloques residuales invertidos, lo que reduce drásticamente el número de parámetros y operaciones sin perder precisión.
+En el ámbito médico, MobileNetV2 es ideal para aplicaciones donde se requiere análisis en tiempo real o con bajo consumo computacional, como la detección rápida de anomalías en imágenes de ultrasonido, el monitoreo con cámaras portátiles o el diagnóstico asistido en entornos con hardware limitado.
 
 ## ResNet
 ResNet introduce la idea de “residual connections” o conexiones de salto, que permiten que la información se transfiera directamente a capas posteriores, evitando el problema de degradación en redes muy profundas. Esto permite construir redes muy profundas sin perder precisión. En el ámbito médico, ResNet es muy útil para clasificaciones complejas y diagnósticos automatizados en imágenes de alta resolución, como resonancias magnéticas o tomografías, donde se requiere un aprendizaje profundo de características finas y jerárquicas.
