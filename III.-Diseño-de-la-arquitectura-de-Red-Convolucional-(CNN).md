@@ -28,11 +28,14 @@ U-Net está diseñada para segmentación de imágenes y es ampliamente usada en 
 
 ## Arquitectura seleccionada
 ### MobileNetV2 ¿Por qué?
-Para este proyecto implementé la arquitectura MobileNetV2, una red neuronal convolucional moderna y eficiente.
-La escogí porque ofrece un equilibrio ideal entre precisión y rapidez, lo que la hace perfecta para trabajar con conjuntos de imágenes médicas sin requerir gran capacidad de cómputo.
-Además, aprovecha el enfoque de transfer learning, que me permitió usar una base de conocimiento ya entrenada y adaptarla a mi problema específico de detección de neumonía.
-Gracias a esto, el modelo pudo aprender características relevantes de las radiografías de tórax en menos tiempo y con buenos resultados, mostrando un rendimiento estable y una clara diferenciación entre casos normales y patológicos.
+En este proyecto implementé la arquitectura MobileNetV2, una red neuronal convolucional diseñada para lograr un excelente equilibrio entre precisión, eficiencia y bajo consumo de recursos.
+Su estructura basada en convoluciones separables en profundidad y bloques residuales invertidos permite extraer características visuales complejas con un número reducido de parámetros, lo que la hace ideal para tareas de análisis de imágenes médicas.
+
+Además, al aplicar transfer learning utilizando la versión preentrenada en ImageNet, el modelo parte con un conocimiento previo sobre formas y texturas generales, lo que facilita su adaptación a las radiografías de tórax.
+Esto resulta especialmente útil porque las imágenes médicas suelen tener datasets limitados y alta variabilidad, por lo que una arquitectura liviana y generalizable como MobileNetV2 logra aprovechar mejor la información disponible.
+
+Por estas razones, MobileNetV2 encaja perfectamente en este proyecto, ya que permite clasificar radiografías como normales o con neumonía de manera eficiente, estable y con un rendimiento adecuado para una aplicación de apoyo diagnóstico en el área biomédica.
 
 
 
-<img width="375" height="612" alt="image" src="https://github.com/user-attachments/assets/a392f990-76ad-4e59-a6bf-81f5e51d699d" />
+<img width="723" height="319" alt="image" src="https://github.com/user-attachments/assets/0806aeaa-3df3-41bc-b7d3-138d8299b0b8" />
