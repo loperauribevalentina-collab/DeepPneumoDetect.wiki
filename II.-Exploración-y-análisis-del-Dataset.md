@@ -28,8 +28,4 @@ En el entrenamiento, se implementó aumento de datos exclusivamente sobre la cla
 Aunque la cantidad total de imágenes no se incrementó significativamente, el modelo fue expuesto a variaciones sintéticas y más diversas de la clase minoritaria en cada época, lo cual contribuyó a disminuir el sesgo de aprendizaje hacia la clase mayoritaria y a mejorar la capacidad de generalización.
 
 En los conjuntos de validación (Val) y prueba (Test) no se aplicó ningún tipo de aumento de datos, ya que su propósito es medir el desempeño real del modelo sobre imágenes que no ha visto durante el entrenamiento. Si se alteraran estas imágenes, los resultados dejarían de reflejar la capacidad real del modelo en escenarios clínicos o de diagnóstico.
-Por ello, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización, los cuales incluyeron:
-
-Redimensionamiento de las imágenes a un tamaño fijo (por ejemplo, 224×224 píxeles), compatible con la arquitectura base seleccionada (MobileNetV2).
-
-Escalado de los valores de píxel a un rango normalizado (generalmente entre 0 y 1 o con media y desviación estándar centradas), garantizando que todas las imágenes sean procesadas bajo las mismas condiciones de iluminación y contraste.
+Por ello, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización
