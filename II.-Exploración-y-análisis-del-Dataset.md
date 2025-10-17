@@ -24,14 +24,17 @@ Las métricas de rendimiento final deben ser interpretadas cuidadosamente, pero 
 
 # ¿Cuál fue el preprocesamiento desarrollado?
 
-En el entrenamiento, se implementó aumento de datos exclusivamente sobre la clase NORMAL (rotaciones, volteos horizontales, cambios leves de brillo, entre otros). Este procedimiento tuvo como objetivo reducir el desbalance de clases existente frente a las imágenes de neumonía, que suelen ser mucho más numerosas.
-Aunque la cantidad total de imágenes no se incrementó significativamente, el modelo fue expuesto a variaciones sintéticas y más diversas de la clase minoritaria en cada época, lo cual contribuyó a disminuir el sesgo de aprendizaje hacia la clase mayoritaria y a mejorar la capacidad de generalización.
+En la fase de entrenamiento, se aplicó aumento de datos exclusivamente sobre la clase NORMAL, incluyendo rotaciones, volteos horizontales y variaciones leves en brillo y contraste.
+Este procedimiento tuvo como objetivo reducir el desbalance de clases existente frente a las imágenes de neumonía, que suelen ser más numerosas. Aunque la cantidad total de imágenes no aumentó de forma considerable, el modelo fue expuesto a variaciones sintéticas y más diversas de la clase minoritaria en cada época, lo que contribuyó a disminuir el sesgo de aprendizaje hacia la clase mayoritaria y a mejorar la capacidad de generalización del modelo.
 
-En los conjuntos de validación (Val) y prueba (Test) no se aplicó ningún tipo de aumento de datos, ya que su propósito es medir el desempeño real del modelo sobre imágenes que no ha visto durante el entrenamiento. Si se alteraran estas imágenes, los resultados dejarían de reflejar la capacidad real del modelo en escenarios clínicos o de diagnóstico.
-Por ello, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización
+En los conjuntos de validación (Val) y prueba (Test) no se aplicó ningún tipo de aumento de datos, ya que su propósito es evaluar el rendimiento real del modelo sobre imágenes que no ha visto previamente.
+Si se modificaran estas imágenes, los resultados dejarían de reflejar la capacidad real del modelo en contextos clínicos o diagnósticos.
+Por esta razón, tanto Val como Test fueron sometidos únicamente a procesos de normalización y estandarización, que incluyeron el ajuste de tamaño de las imágenes y el escalado de los valores de píxel a un rango uniforme.
 
 ## Balanceo y muestreo de clases
 
-Dado que la base de datos Chest X-Ray (Pneumonia) presenta un número significativamente mayor de imágenes de neumonía respecto a las normales, se emplearon estrategias para mitigar este desbalance.
-En particular, se calculó un peso por clase mediante class_weight y se utilizó un muestreador ponderado (WeightedRandomSampler) que permite equilibrar la representación de ambas clases en cada lote de entrenamiento.
-De esta manera, cada mini-lote de imágenes mantiene una proporción más justa entre clases, lo que evita que la red se incline hacia la detección preferente de neumonía.
+Dado que la base de datos Chest X-Ray (Pneumonia) presenta un número considerablemente mayor de imágenes con neumonía que normales, se implementaron estrategias para mitigar el desbalance de clases.
+En particular, se calcularon pesos por clase mediante class_weight, y se utilizó un muestreador ponderado (WeightedRandomSampler) para equilibrar la frecuencia de aparición de ambas clases durante el entrenamiento.
+
+De esta forma, cada mini-lote de imágenes mantiene una proporción más justa entre clases, evitando que la red aprenda una preferencia excesiva hacia la clase con mayor número de muestras (neumonía).
+Este enfoque garantiza un entrenamiento más equilibrado y justo, mejorando la capacidad del modelo para identificar correctamente tanto casos normales como patológicos.
